@@ -84,7 +84,7 @@ var questions = [
     new Question("When do we celebrate our Independence Day?", ["15 June", "15 August", "6 February", "09 July"], "15 August"),
      new Question("How was Tamil Nadu known?", ["Mysore", "Madras", "Hyderabad", "Bombay"], "Madras"),
     new Question("Which is the first state to be formed on the basis of language?", ["Andhra Pradesh", "Assam", "Tamil Nadu", "Haryana"], "Andhra Pradesh"),
-    new Question("Who was the first Indian woman to win a medal in the Olympics??", ["Karnam Maleshwari", "P.T.Usha", "Kunjarani Devi", "Bachendri Pal"], "Kunjarani Devi"),
+    new Question("Who was the first Indian woman to win a medal in the Olympics??", ["Karnam Malleswari", "P.T.Usha", "Kunjarani Devi", "Bachendri Pal"], "Karnam Malleswari"),
    new Question("Natya - Shastra' the main source of India's classical dances was written by _____", ["Bharat Muni", "Nara Muni", "Tandu Muni", "Abhinav Gupt"], "Bharat Muni"),
     new Question("The ratio of width of our National flag to its length is _____", ["1:4", "2:5", "2:3", "4:3"], "2:3")
 ];
